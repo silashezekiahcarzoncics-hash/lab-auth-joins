@@ -1,0 +1,41 @@
+# Lab Auth API
+
+A Node.js + Express + MySQL authentication API using **JWT** with token revocation support.  
+It provides signup, login, logout, and profile endpoints for managing authenticated users.
+
+---
+
+## 📌 Project Overview
+This API allows:
+- **User Signup** with hashed passwords using `bcryptjs`
+- **User Login** with JWT token generation
+- **Token Revocation** on logout (stored in `revoked_tokens` table)
+- **Profile Access** with middleware authentication
+- **Role-based handling** (default `student`, but extensible)
+
+It uses:
+- **Express.js** – API framework  
+- **MySQL2** – Database integration  
+- **bcryptjs** – Password hashing  
+- **jsonwebtoken** – JWT auth  
+- **dotenv** – Config management  
+- **uuid** – Unique JTI for token tracking  
+
+---
+
+## ⚙️ Setup Steps
+
+### 1. Clone the Repository
+```bash
+git clone <your-repo-url>
+cd lab-auth-api
+
+REQUIRED installation:
+npm init -y
+npm install express mysql2 dotenv cors bcryptjs jsonwebtoken uuid
+npm install -D nodemon
+
+once done. run, " npm run dev"
+
+click this link:
+http://localhost:3000/api/health
