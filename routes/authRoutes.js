@@ -1,4 +1,4 @@
-//p\lab-auth-api\routes\authRoutes.js
+//\lab-auth - joins\routes\authRoutes.js
 const express = require('express');
 const router = express.Router();
 const auth = require('../middleware/auth');
